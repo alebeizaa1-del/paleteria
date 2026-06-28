@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paletería</title>
+<style>
+body{margin:0;font-family:Arial;background:#eee}
+header{height:260px;background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),url('https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1400&q=80') center/cover;color:#fff;display:flex;align-items:center;justify-content:center}
+header h1{font-size:60px;text-shadow:2px 2px 6px #000}
+nav{background:#ff3f98;padding:15px;text-align:center}
+nav a{color:#fff;text-decoration:none;margin:0 18px;font-weight:bold}
+.card{width:90%;max-width:1050px;background:#fff;margin:35px auto;padding:25px;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.title{width:220px;margin:auto;background:#ff3f98;color:#fff;text-align:center;padding:10px;border-radius:20px;font-size:24px}
+.flex{display:flex;gap:25px;align-items:center;justify-content:space-around;flex-wrap:wrap;margin-top:20px}
+img{width:220px;height:220px;border-radius:50%;object-fit:cover}
+ul{columns:2;font-size:18px}
+.price{text-align:center;font-size:30px;font-weight:bold;margin-top:20px}
+footer{background:#333;color:#fff;text-align:center;padding:20px;margin-top:30px}
+</style>
+</head>
+<body>
+<header><h1>PALETAS</h1></header>
+<nav><a href="#f">Fruta</a><a href="#c">Crema</a><a href="#ch">Chile</a><a href="#l">Licor</a></nav>
+
+<div class="card" id="f"><div class="title">Fruta</div><div class="flex">
+<img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=600&q=80">
+<ul><li>Mango</li><li>Fresa</li><li>Limón</li><li>Piña</li><li>Sandía</li><li>Kiwi</li><li>Melón</li><li>Guayaba</li><li>Durazno</li><li>Maracuyá</li></ul>
+</div><div class="price">$1.75</div></div>
+
+<div class="card" id="c"><div class="title">Crema Italiana</div><div class="flex">
+<img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=600&q=80">
+<ul><li>Oreo</li><li>Chocolate</li><li>Vainilla</li><li>Café</li><li>Coco</li><li>Pistache</li><li>Cajeta</li><li>Nuez</li></ul>
+</div><div class="price">$1.75</div></div>
+
+<div class="card" id="ch"><div class="title">Con Chile</div><div class="flex">
+<img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=600&q=80">
+<ul><li>Mango con chile</li><li>Piña con chile</li><li>Sandía con chile</li><li>Pepino con chile</li><li>Chamoy</li><li>Tamarindo</li><li>Limón con chile</li></ul>
+</div><div class="price">$1.75</div></div>
+
+<div class="card" id="l"><div class="title">Con Licor</div><div class="flex">
+<img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=80">
+<ul><li>Baileys</li><li>Mojito</li><li>Piña Colada</li><li>Margarita</li><li>Tequila Sunrise</li><li>Vodka Limón</li></ul>
+</div><div class="price">$1.75</div></div>
+
+<footer>Paletería • Todos los sabores sujetos a disponibilidad.</footer>
+</body></html>
